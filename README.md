@@ -64,6 +64,7 @@ The goal is to be the definitive place to discover and install resources that le
 - **[OCI AI Agent Platform Documentation](https://docs.oracle.com/en-us/iaas/Content/generative-ai-agents/overview.htm)** `Official` — Concepts, quickstart, and ADK reference.
 - **[Add a Function Tool to an Agent using the ADK](https://docs.oracle.com/en-us/iaas/Content/generative-ai-agents/add-tool-adk.htm)** `Official` — Tutorial for registering local Python tools with OCI AI agents.
 - **[Deploy Agentic AI using OCI AI Agent Platform](https://docs.oracle.com/en/solutions/deploy-agentic-ai-agent-platform/index.html)** `Official` — Reference architecture for a Fusion/Autonomous DB agent solution.
+- **[ReMynd MCP](https://github.com/move37-com/remynd-mcp)** - MCP server for ReMynd — gives Claude Code, Codex, or any MCP agent access to local photographic memory stored on your computer by default.
 
 ---
 
